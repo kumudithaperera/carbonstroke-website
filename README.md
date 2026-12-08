@@ -16,7 +16,7 @@ the case study frames on the "CarbonStroke website" canvas).
 ```
 .
 ├── index.html            # homepage: studio, apps, client work, contact
-├── work/                 # client case studies (corner-store, eve, ceylinco-vip,
+├── work/                 # client case studies (corner-store, eve,
 │                         #   wave-creations, yez-packaging)
 ├── apps/                 # app case studies (morsel, ossie) and the Ossie
 │                         #   app page with placeholder legal pages (ossie/)
