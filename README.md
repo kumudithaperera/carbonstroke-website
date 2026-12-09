@@ -18,9 +18,13 @@ the case study frames on the "CarbonStroke website" canvas).
 ├── index.html            # homepage: studio, apps, client work, contact
 ├── work/                 # client case studies (corner-store, eve,
 │                         #   wave-creations, yez-packaging)
-├── apps/                 # app case studies (morsel, ossie) and the Ossie
-│                         #   app page with placeholder legal pages (ossie/)
+├── apps/                 # app case studies (morsel, ossie), the Ossie app
+│                         #   page with placeholder legal pages (ossie/), and
+│                         #   the Morsel privacy policy and terms (morsel/,
+│                         #   generated: see "Morsel legal pages")
+├── scripts/              # sync-morsel-legal.py
 ├── css/styles.css        # site styles (responsive + reduced-motion)
+├── css/legal.css         # long-form legal pages (Morsel privacy and terms)
 ├── css/ossie.css         # Ossie app page: site layout, Ossie UI mockups
 ├── js/main.js            # menu, scroll reveal, mailto form
 ├── assets/
@@ -33,6 +37,20 @@ the case study frames on the "CarbonStroke website" canvas).
 ├── .nojekyll             # tell GitHub Pages to serve files as-is
 └── README.md
 ```
+
+## Morsel legal pages
+
+`apps/morsel/privacy.html` and `apps/morsel/terms.html` are generated from the
+Morsel site (`../Morsel/site`). Do not edit them by hand. After the Morsel
+policy changes, run:
+
+```bash
+python3 scripts/sync-morsel-legal.py          # rewrite the two pages
+python3 scripts/sync-morsel-legal.py --check  # exit 1 if they are stale
+```
+
+A scheduled task runs this every two weeks and leaves the result uncommitted
+for review.
 
 ## Contact form
 
