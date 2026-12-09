@@ -81,7 +81,7 @@ TEMPLATE = """<!doctype html>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@500;600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="../../css/styles.css?v=7" />
-  <link rel="stylesheet" href="../../css/legal.css?v=1" />
+  <link rel="stylesheet" href="../../css/legal.css?v=2" />
 
   <!-- Content ships visible; the scroll-reveal animation is opt-in and only
        applies once we know scripting is available. -->
