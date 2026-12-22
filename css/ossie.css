@@ -94,7 +94,7 @@
 
 /* ---------- Privacy ---------- */
 .osp-privacy { background: var(--cream-2); }
-.osp-modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.osp-modes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .osp-mode { background: var(--cream); border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
 .osp-mode > svg { width: 26px; height: 26px; color: var(--os-tint); }
 .osp-mode h3 { font-size: 21px; margin: 16px 0 8px; }
@@ -181,11 +181,12 @@
 .os-vcard .os-pill { background: rgba(163,217,220,.14); color: #a3d9dc; }
 .os-vcard .os-pill.neutral { background: #2c2c2e; color: #b0b0b5; }
 
-/* ---------- Legal placeholder pages ---------- */
+/* ---------- Legal pages ---------- */
 .os-legal { padding: 56px 0 120px; }
 .os-legal-in { max-width: 680px; }
 .os-legal h1 { font-size: clamp(36px, 5vw, 52px); margin: 40px 0 16px; }
-.os-legal .lead { font-size: 18px; color: var(--body); }
+.os-legal .updated { font-size: 14px; color: var(--muted); }
+.os-legal .lead { font-size: 18px; color: var(--body); margin-top: 16px; }
 .os-notice { display: flex; gap: 14px; align-items: flex-start; margin: 32px 0 36px; padding: 18px 20px; border-radius: 16px; background: var(--os-inbox-fill); border: 1px solid #efe2d3; color: var(--os-inbox); }
 .os-notice p { color: var(--ink); font-size: 15px; }
 .os-notice b { font-weight: 600; }
