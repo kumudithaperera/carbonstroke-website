@@ -21,11 +21,13 @@ the case study frames on the "CarbonStroke website" canvas).
 ├── apps/                 # app case studies (morsel, ossie), the Ossie app
 │                         #   page with placeholder legal pages (ossie/), and
 │                         #   the Morsel privacy policy and terms (morsel/,
-│                         #   generated: see "Morsel legal pages")
+│                         #   generated: see "Morsel legal pages"), and the
+│                         #   Chadism page with its privacy and terms (chadism/)
 ├── scripts/              # sync-morsel-legal.py
 ├── css/styles.css        # site styles (responsive + reduced-motion)
 ├── css/legal.css         # long-form legal pages (Morsel privacy and terms)
 ├── css/ossie.css         # Ossie app page: site layout, Ossie UI mockups
+├── css/chadism.css       # Chadism app page: dark hero and phone mockups
 ├── js/main.js            # menu, scroll reveal, mailto form
 ├── assets/
 │   ├── img/hero.jpg      # optimized hero background

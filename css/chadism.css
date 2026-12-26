@@ -1,0 +1,60 @@
+/* ============================================================
+   Chadism app page (apps/chadism.html). Colours and fonts for
+   the light parts come from styles.css; the dark hero uses the
+   app's own palette. The page CSP blocks inline style
+   attributes, so every rule lives here.
+   Source design: Doop canvas "Chadism", page "Website", A-1.
+   ============================================================ */
+
+:root { --ch-ground: #2f2f2f; --ch-ink: #efebe3; --ch-muted: #b0a99e; --ch-accent: #f28b82; --ch-outline: #7d7d7d; }
+
+/* ---------- Header on the dark band ---------- */
+.ch-hdr { background: var(--ch-ground); color: var(--ch-ink); }
+.ch-hdr .nav, .ch-hdr .nav a:hover, .ch-hdr .nav .on { color: var(--ch-ink); }
+.ch-hdr .tag-new { background: var(--ch-ink); color: var(--ch-ground); }
+.ch-hdr .hdr-in > .btn { background: transparent; border-color: var(--ch-ink); color: var(--ch-ink); }
+.ch-hdr .nav-toggle span { background: var(--ch-ink); }
+.ch-hdr .mobile-menu { color: var(--ink); }
+.ch-hdr :focus-visible, .ch-hero :focus-visible { outline-color: var(--ch-accent); }
+
+/* ---------- Hero ---------- */
+.ch-hero { background: var(--ch-ground); color: var(--ch-ink); overflow: hidden; }
+.ch-hero-in { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 48px; align-items: center; padding-top: 16px; padding-bottom: 40px; }
+.ch-hero h1 { font-size: clamp(44px, 5.4vw, 68px); }
+.ch-lead { margin-top: 24px; font-size: 20px; color: var(--ch-muted); max-width: 460px; }
+.ch-acts { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; margin-top: 36px; }
+.ch-soon { background: var(--cream); color: var(--ink); border-radius: 999px; padding: 15px 26px; font-weight: 600; }
+.ch-support { color: var(--ch-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.ch-note { margin-top: 24px; font-size: 15px; color: var(--ch-muted); }
+
+/* Two tilted phones. Sizes are percentages of the 672 x 700 design stage. */
+.ch-stage { position: relative; width: 100%; max-width: 672px; margin: 0 auto; aspect-ratio: 672 / 700; }
+.ch-phone { position: absolute; width: 41.67%; overflow: hidden; border-radius: 14% / 6.6%; transform: rotate(-6deg); box-shadow: 0 36px 64px rgba(0, 0, 0, .5), 0 0 0 1.5px var(--ch-outline); }
+.ch-phone img { width: 100%; }
+.ch-phone-a { left: 7.3%; top: 11.1%; }
+.ch-phone-b { left: 51.3%; top: 4.9%; }
+
+/* ---------- Body ---------- */
+.ch-sec { padding-top: 88px; }
+.ch-sec h2 { font-size: clamp(30px, 3.4vw, 40px); }
+.ch-rows { margin-top: 28px; border-bottom: 1px solid var(--line); }
+.ch-row { display: grid; grid-template-columns: 400px minmax(0, 1fr); gap: 48px; padding: 22px 0; border-top: 1px solid var(--line); }
+.ch-row h3 { font-size: 22px; }
+.ch-row p { color: var(--body); max-width: 560px; }
+.ch-sec-last { padding-top: 80px; padding-bottom: 88px; }
+.ch-card { background: var(--cream-2); border-radius: 24px; padding: 48px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px 48px; }
+.ch-card h2 { font-size: clamp(24px, 3vw, 32px); }
+.ch-card p { margin-top: 10px; color: var(--body); }
+.ch-links { display: flex; flex-wrap: wrap; gap: 12px 28px; }
+.ch-links a { color: var(--orange-t); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+
+@media (max-width: 1024px) {
+  .ch-hero-in { grid-template-columns: 1fr; padding-top: 32px; }
+  .ch-row { grid-template-columns: 1fr; gap: 8px; }
+}
+
+@media (max-width: 640px) {
+  .ch-sec { padding-top: 56px; }
+  .ch-sec-last { padding-bottom: 56px; }
+  .ch-card { padding: 28px 24px; }
+}

@@ -123,14 +123,14 @@ section[id], footer[id] { scroll-margin-top: 24px; }
 .url:hover { color: #fff; }
 .feat-art { background: radial-gradient(120% 90% at 70% 40%, #f2a27f 0%, #e8552d 55%, #c8431f 100%); position: relative; min-height: 600px; overflow: hidden; }
 .feat-art img { position: absolute; width: 118%; max-width: none; left: -6%; top: 28px; }
-.more-apps { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px; margin-top: 24px; }
+.more-apps { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
 .slot { border-radius: 22px; padding: 34px 36px; display: flex; gap: 22px; align-items: flex-start; }
 .slot h4 { font-size: 22px; color: #fff; }
 .slot p { font-size: 14px; color: #a9a39a; margin-top: 6px; }
-.slot-ossie { position: relative; border: 1px solid rgba(255,255,255,.08); background: #2f2c29; }
+.slot-app { position: relative; border: 1px solid rgba(255,255,255,.08); background: #2f2c29; }
 .slot-links a { position: relative; z-index: 2; }
-.slot-ossie > img { width: 64px; height: 64px; border-radius: 16px; flex: none; background: #fff; }
-.slot-ossie .body-col { flex: 1; }
+.slot-app > img { width: 64px; height: 64px; border-radius: 16px; flex: none; background: #fff; }
+.slot-app .body-col { flex: 1; }
 .slot-title { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
 .slot-title a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .dev { font-size: 10px; letter-spacing: .1em; color: #f2c48a; border: 1px solid rgba(242,196,138,.35); padding: 3px 8px; border-radius: 999px; }
@@ -138,7 +138,7 @@ section[id], footer[id] { scroll-margin-top: 24px; }
 .slot-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; }
 .notify { font-size: 14px; font-weight: 600; color: var(--orange); }
 .notify:hover { text-decoration: underline; text-underline-offset: 4px; }
-.slot-solid { border: 1.5px solid rgba(255,255,255,.18); background: #2a2725; }
+.slot-solid { grid-column: 1 / -1; border: 1.5px solid rgba(255,255,255,.18); background: #2a2725; }
 .slot .ic { width: 52px; height: 52px; border-radius: 14px; border: 1.5px solid rgba(229,132,60,.4); display: grid; place-items: center; color: var(--orange); font-size: 24px; flex: none; }
 
 /* Client work */
